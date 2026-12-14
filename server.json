@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.angellr21/angellr21-radar",
+  "title": "ANGELLR21 Radar",
+  "description": "Hyperlocal market intelligence & closed-loop telemetry MCP server with 3x3 spatial sampling.",
+  "version": "3.1.0",
+  "websiteUrl": "https://radar.angellr21.com",
+  "repository": {
+    "url": "https://github.com/angellr21/angellr21-radar-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://radar.angellr21.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Tenant-isolated Bearer API key (format: Bearer a21_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
