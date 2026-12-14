@@ -1,5 +1,7 @@
 # ANGELLR21 Radar — Remote MCP Server for Hyperlocal Market Intelligence
 
+[![mcptry](https://mcptry.com/badge/io.github.angellr21/angellr21-radar)](https://mcptry.com/servers/io.github.angellr21/angellr21-radar)
+
 **ANGELLR21 Radar** is a production, multi-tenant **Remote MCP Server** (`Streamable HTTP · 2025-03-26`) and **REST API v1** that equips AI agents (Claude Desktop, Cursor, n8n, Make, and custom orchestrators) with **scientifically rigorous hyperlocal market intelligence** and **closed-loop telemetry**.
 
 Instead of fragile HTML scraping or uncalibrated heuristics, ANGELLR21 Radar orchestrates official **Google Cloud** (Places API New, Google Ads 12-month series, GA4 Data API, PageSpeed/CrUX), **Meta Graph API** (Ad Library + 20 km Delivery Estimate), **Cloudflare Radar / GraphQL**, and a native **Go 1.24 HTTP web-gap probe** — returning LLM-optimized derived JSON payloads (`< 4 KB`) with strict tenant isolation and Zero-PII enforcement.
