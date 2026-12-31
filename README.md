@@ -1,8 +1,9 @@
 # ANGELLR21 Radar — Remote MCP Server for Hyperlocal Market Intelligence
 
-[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-v3.1.0-11141B?style=flat-square&logo=anthropic&logoColor=ADFF1C)](https://registry.modelcontextprotocol.io/v0/servers/io.github.angellr21%2Fangellr21-radar/versions/latest)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-v3.1.0-11141B?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers/io.github.angellr21%2Fangellr21-radar/versions/latest)
 [![Glama](https://img.shields.io/badge/Glama-Listed_Connector-16A34A?style=flat-square)](https://glama.ai/mcp/connectors/io.github.angellr21/angellr21-radar)
 [![mcptry](https://mcptry.com/badge/io.github.angellr21/angellr21-radar)](https://mcptry.com/servers/io.github.angellr21/angellr21-radar)
+[![Validate](https://github.com/angellr21/angellr21-radar-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/angellr21/angellr21-radar-mcp/actions/workflows/validate.yml)
 
 **ANGELLR21 Radar** is a production, multi-tenant **Remote MCP Server** (`Streamable HTTP · 2025-03-26`) and **REST API v1** that equips AI agents (Claude Desktop, Cursor, n8n, Make, and custom orchestrators) with **scientifically rigorous hyperlocal market intelligence** and **closed-loop telemetry**.
 
@@ -70,6 +71,15 @@ Instead of fragile HTML scraping or uncalibrated heuristics, ANGELLR21 Radar orc
 - **Transport:** HTTP Streamable (`2025-03-26`)
 - **Endpoint URL:** `https://radar.angellr21.com/mcp`
 - **Authentication:** Header Auth → `Authorization: Bearer a21_live_YOUR_API_KEY`
+
+### Go Zero-Dependency Example (`examples/go-mcp-client`)
+
+```bash
+export RADAR_API_KEY="a21_live_YOUR_API_KEY"
+cd examples/go-mcp-client && go run .
+```
+
+The outbound SSRF-safe dialer powering ANGELLR21 Radar's web probes and webhook delivery is also open-sourced as [`angellr21/go-safedial`](https://github.com/angellr21/go-safedial).
 
 ---
 

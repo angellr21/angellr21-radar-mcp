@@ -1,0 +1,34 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate server.json manifest
+        run: |
+          python3 -c '
+          import json
+          d = json.load(open("server.json"))
+          assert d["name"] == "io.github.angellr21/angellr21-radar"
+          assert d["remotes"][0]["type"] == "streamable-http"
+          assert d["remotes"][0]["url"] == "https://radar.angellr21.com/mcp"
+          print("server.json OK:", d["version"])
+          '
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+      - name: Vet and build Go MCP client example
+        working-directory: examples/go-mcp-client
+        run: |
+          go vet ./...
+          go build ./...
