@@ -4,6 +4,8 @@
 [![Glama](https://img.shields.io/badge/Glama-Listed_Connector-16A34A?style=flat-square)](https://glama.ai/mcp/connectors/io.github.angellr21/angellr21-radar)
 [![mcptry](https://mcptry.com/badge/io.github.angellr21/angellr21-radar)](https://mcptry.com/servers/io.github.angellr21/angellr21-radar)
 [![Validate](https://github.com/angellr21/angellr21-radar-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/angellr21/angellr21-radar-mcp/actions/workflows/validate.yml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-angellr21-angellr21-radar-mcp-35ef48f7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-angellr21-angellr21-radar-mcp-35ef48f7)
+
 
 **ANGELLR21 Radar** is a production, multi-tenant **Remote MCP Server** (`Streamable HTTP · 2025-03-26`) and **REST API v1** that equips AI agents (Claude Desktop, Cursor, n8n, Make, and custom orchestrators) with **scientifically rigorous hyperlocal market intelligence** and **closed-loop telemetry**.
 
